@@ -1,23 +1,88 @@
-# 💫 About Me:
-🔭 I’m currently working on: Final Engineering Project - Scalable Backend Systems with NestJS & Prisma.<br><br>👯 I’m looking to collaborate on: Open source projects involving React + Vite or high-performance Microservices.<br><br>🤝 I’m looking for help with: Advanced DevOps practices and Cloud Architecture (AWS/Azure).<br><br>🌱 I’m currently learning: Clean Architecture patterns and advanced SQL Optimization.<br><br>💬 Ask me about: NestJS, React, Scrum methodology, and GitFlow.<br><br>⚡ Fun fact: I'm an Ultimate Frisbee player—I know that timing and precision are as critical on the field as they are in a production deployment.
+<h1 align="center">Roy M. Rodríguez</h1>
 
+<p align="center">
+  Full Stack Developer | Systems Engineering
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/el.royy) 
-
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=Prisma&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=TheRoy-99&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=TheRoy-99&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TheRoy-99&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=TheRoy-99&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  Backend Development · Software Architecture · AI Integrations
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=TheRoy-99&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About me
+
+I'm a developer from Colombia focused on building practical
+software solutions for real-world problems.
+
+- Backend development with NestJS and TypeScript.
+- Web and mobile application development.
+- REST APIs, databases and AI integrations.
+- Software architecture and engineering best practices.
+- Git workflows, automated testing and CI/CD.
+
+### Tech Stack
+
+**Backend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**DevOps & Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+
+### Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [ORIENTA AI](https://github.com/TheRoy-99/vocational-guidance-ai-backend) | AI-powered vocational guidance backend | NestJS, Prisma, PostgreSQL |
+| [Photography Portfolio](https://github.com/TheRoy-99/portafolioJeff) | Photography and client gallery management platform | React, Supabase, Vercel |
+| Cafilotes | Offline-first coffee farm management application | React Native, Expo, SQLite |
+| StikSound | Multimedia automation and WhatsApp integration | Node.js, TypeScript, FFmpeg |
+| [Git Flow Maven](https://github.com/TheRoy-99/gitFlowMaven) | Git workflows and automated testing | Java, Maven, JaCoCo |
+
+*Cafilotes and StikSound are currently private projects.*
+
+### Engineering Practices
+
+- Clean and hexagonal architecture.
+- RESTful API design.
+- Git Flow and GitHub Flow.
+- Conventional Commits and semantic versioning.
+- Pull Requests and code review.
+- Automated testing and continuous integration.
+- Environment-based configuration.
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheRoy-99&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
+
+---
+
+<p align="center">
+  Building software with purpose, precision and continuous improvement.
+</p>
